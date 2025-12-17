@@ -1,0 +1,32 @@
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="game.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Number
+            <br>
+            Guessing Game
+        </h1>
+        <p>Guess a number between 1 and 80</p>
+        <input type="number" id="guess" placeholder="Enter your number">
+        <button onclick="check()">submit</button>
+        <p id="message"></p>
+        <p id="attempts"></p>
+        <button onclick="restartGame()" style="display: none;" id="restartBtn">Restart Game</button>
+
+
+    </div>
+
+
+
+
+    <script src="game.js"></script>
+</body>
+
+</html>
